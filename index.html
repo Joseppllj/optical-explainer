@@ -370,7 +370,7 @@ g+=`<line x1="${x0}" y1="190" x2="${x1}" y2="190" stroke="var(--line)" stroke-wi
 ticks.forEach(([v,t])=>{const x=lg(v);g+=`<line x1="${x}" y1="184" x2="${x}" y2="196" stroke="var(--mute)"/><text x="${x}" y="222" class="lbs" text-anchor="middle">${t}</text>`});
 const segs=[[0.002,0.005,'cu','晶片到 CPO 光引擎',58],[0.1,0.25,'cu','交換器晶片到面板（PCB）',94],[0.3,2,'cu','機櫃內 NVLink 銅纜',130],[3,50,'fib','機櫃到 Leaf（跳線）',58],[50,500,'fib','Leaf 到 Spine（主幹光纜）',94]];
 segs.forEach(([a,b,c,t,y])=>{const xa=lg(a),xb=lg(b);g+=`<rect x="${xa}" y="${y+20}" width="${Math.max(xb-xa,10)}" height="12" rx="6" fill="var(--${c==='cu'?'cu':'fib'})"/><text x="${xa}" y="${y+8}" class="lbs" style="fill:var(--ink)">${t}</text>`});
-g+=`<path d="M${lg(0.15)} 168 C ${lg(0.05)} 178, ${lg(0.01)} 178, ${lg(0.004)} 168" fill="none" stroke="var(--acc)" stroke-width="3" marker-end="url(#ah)"/><text x="${lg(0.02)}" y="178" class="lbs" style="fill:var(--acc)" text-anchor="middle">CPO</text>`;
+g+=`<path d="M${lg(0.15)} 168 C ${lg(0.05)} 178, ${lg(0.01)} 178, ${lg(0.004)} 168" fill="none" stroke="var(--acc)" stroke-width="3" marker-end="url(#ah)"/><text x="${lg(0.02)}" y="150" class="lbs" style="fill:var(--acc)" text-anchor="middle">CPO</text>`;
 s.innerHTML=`<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>`+g;
 }
 
